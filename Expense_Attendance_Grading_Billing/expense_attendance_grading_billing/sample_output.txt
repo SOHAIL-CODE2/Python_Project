@@ -1,0 +1,267 @@
+[Student: Paras Yadav | Roll No: 2601940014]
+
+Expense, attendance, grading and billing
+1. Expense Management
+2. Attendance Management
+3. Grading System
+4. Billing System
+5. View Reports
+6. Exit
+Enter your choice (1-6): 
+Expense management
+1. Add expense
+2. View all expenses
+3. Expense summary
+4. Back
+Enter your choice (1-4): Description: Category (Food/Travel/Utilities/Stationery/Other): Amount: Expense added successfully!
+
+Expense management
+1. Add expense
+2. View all expenses
+3. Expense summary
+4. Back
+Enter your choice (1-4): Description             Category             Amount
+Lunch                   Food                 250.50
+
+Expense management
+1. Add expense
+2. View all expenses
+3. Expense summary
+4. Back
+Enter your choice (1-4): CATEGORY                 TOTAL
+Food                    250.50
+Travel                    0.00
+Utilities                 0.00
+Stationery                0.00
+Other                     0.00
+GRAND TOTAL             250.50
+Highest expense: Lunch (Food) - 250.50
+Lowest expense:  Lunch (Food) - 250.50
+
+Expense management
+1. Add expense
+2. View all expenses
+3. Expense summary
+4. Back
+Enter your choice (1-4): 
+Expense, attendance, grading and billing
+1. Expense Management
+2. Attendance Management
+3. Grading System
+4. Billing System
+5. View Reports
+6. Exit
+Enter your choice (1-6): 
+Attendance management
+1. Set working days
+2. Add person
+3. View attendance
+4. Attendance summary
+5. Back
+Enter your choice (1-5): Total working days (at least 1): Working days set to 40.
+
+Attendance management
+1. Set working days
+2. Add person
+3. View attendance
+4. Attendance summary
+5. Back
+Enter your choice (1-5): Name: ID: Days present (0-40): Attendance recorded successfully!
+
+Attendance management
+1. Set working days
+2. Add person
+3. View attendance
+4. Attendance summary
+5. Back
+Enter your choice (1-5): Name                ID                 Total   Present     Percent  Status
+Asha Rao            S001                  40        30      75.00%  Eligible
+
+Attendance management
+1. Set working days
+2. Add person
+3. View attendance
+4. Attendance summary
+5. Back
+Enter your choice (1-5): Total people: 1
+Average attendance: 75.00%
+Highest: Asha Rao (75.00%)
+Lowest: Asha Rao (75.00%)
+Eligible: 1 | Warning: 0 | Shortage: 0
+
+Attendance management
+1. Set working days
+2. Add person
+3. View attendance
+4. Attendance summary
+5. Back
+Enter your choice (1-5): 
+Expense, attendance, grading and billing
+1. Expense Management
+2. Attendance Management
+3. Grading System
+4. Billing System
+5. View Reports
+6. Exit
+Enter your choice (1-6): 
+Grading system
+1. Add student marks
+2. View report cards
+3. Class summary
+4. Back
+Enter your choice (1-4): Student name: Number of subjects (1-20): Subject 1 name [Maths]: Maths marks (0-100): Subject 2 name [Science]: Science marks (0-100): Subject 3 name [English]: English marks (0-100): Subject 4 name [History]: History marks (0-100): Subject 5 name [Computer]: Computer marks (0-100): 
+Report card
+Student: Asha Rao
+Subject                    Marks
+Maths                      92.00
+Science                    88.00
+English                    79.00
+History                    85.00
+Computer                   95.00
+Total: 439.00/500.00
+Average: 87.80
+Percentage: 87.80%
+Grade: A (Excellent)
+Result: PASS
+
+Grading system
+1. Add student marks
+2. View report cards
+3. Class summary
+4. Back
+Enter your choice (1-4): Students: 1
+Class average: 87.80%
+Topper: Asha Rao (87.80%)
+Pass count: 1 | Fail count: 0
+
+Grading system
+1. Add student marks
+2. View report cards
+3. Class summary
+4. Back
+Enter your choice (1-4): 
+Expense, attendance, grading and billing
+1. Expense Management
+2. Attendance Management
+3. Grading System
+4. Billing System
+5. View Reports
+6. Exit
+Enter your choice (1-6): 
+Billing system
+1. Create bill
+2. View bills
+3. Back
+Enter your choice (1-3): Customer name: Add items one by one. Type 'done' when finished.
+Item name (or done): Unit price: Quantity (at least 1): Item name (or done): 
+Invoice
+Bill No: B-0001  Date: 2026-11-14
+Customer: Rohan Sharma
+Item                       Price   Qty       Total
+Notebook                   45.00    10      450.00
+Subtotal: 450.00
+Discount (0%): -0.00
+Taxable amount: 450.00
+Tax (18%): 81.00
+GRAND TOTAL: 531.00
+Thank you for your purchase!
+
+Billing system
+1. Create bill
+2. View bills
+3. Back
+Enter your choice (1-3): 
+Expense, attendance, grading and billing
+1. Expense Management
+2. Attendance Management
+3. Grading System
+4. Billing System
+5. View Reports
+6. Exit
+Enter your choice (1-6): 
+Reports
+1. Expense report
+2. Attendance report
+3. Grading report
+4. Billing report
+5. Export report to .txt
+6. Back
+Enter your choice (1-6): Description             Category             Amount
+Lunch                   Food                 250.50
+CATEGORY                 TOTAL
+Food                    250.50
+Travel                    0.00
+Utilities                 0.00
+Stationery                0.00
+Other                     0.00
+GRAND TOTAL             250.50
+Highest expense: Lunch (Food) - 250.50
+Lowest expense:  Lunch (Food) - 250.50
+
+
+Reports
+1. Expense report
+2. Attendance report
+3. Grading report
+4. Billing report
+5. Export report to .txt
+6. Back
+Enter your choice (1-6): Name                ID                 Total   Present     Percent  Status
+Asha Rao            S001                  40        30      75.00%  Eligible
+Total people: 1
+Average attendance: 75.00%
+Highest: Asha Rao (75.00%)
+Lowest: Asha Rao (75.00%)
+Eligible: 1 | Warning: 0 | Shortage: 0
+
+
+Reports
+1. Expense report
+2. Attendance report
+3. Grading report
+4. Billing report
+5. Export report to .txt
+6. Back
+Enter your choice (1-6): Students: 1
+Class average: 87.80%
+Topper: Asha Rao (87.80%)
+Pass count: 1 | Fail count: 0
+
+
+Reports
+1. Expense report
+2. Attendance report
+3. Grading report
+4. Billing report
+5. Export report to .txt
+6. Back
+Enter your choice (1-6): 
+Invoice
+Bill No: B-0001  Date: 2026-11-14
+Customer: Rohan Sharma
+Item                       Price   Qty       Total
+Notebook                   45.00    10      450.00
+Subtotal: 450.00
+Discount (0%): -0.00
+Taxable amount: 450.00
+Tax (18%): 81.00
+GRAND TOTAL: 531.00
+Thank you for your purchase!
+
+
+Reports
+1. Expense report
+2. Attendance report
+3. Grading report
+4. Billing report
+5. Export report to .txt
+6. Back
+Enter your choice (1-6): 
+Expense, attendance, grading and billing
+1. Expense Management
+2. Attendance Management
+3. Grading System
+4. Billing System
+5. View Reports
+6. Exit
+Enter your choice (1-6): Thank you for using the system. Goodbye!
